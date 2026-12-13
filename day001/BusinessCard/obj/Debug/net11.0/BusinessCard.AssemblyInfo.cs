@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusinessCard")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+244c8bf73bdd9743d44c1b1b59db5cc0fff44bb9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+447a765061472154896d37c580b43ffae4eb4a6d")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusinessCard")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusinessCard")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
