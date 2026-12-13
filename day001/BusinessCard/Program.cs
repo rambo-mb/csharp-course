@@ -1,14 +1,12 @@
-﻿using System;
-
-namespace BusinessCard;
+﻿namespace BusinessCard;
 
 class Program
 {
     static void Main(string[] args)
     {
         // TODO: handle missing name (day 3)
-        // Console.WriteLine($"Hello, {args[0]}");
-        // Console.WriteLine();
+        Console.WriteLine($"Hello, {args[0]}");
+        Console.WriteLine();
 
         string name = "IZZATJON QODIROV";
         string job = "Software Engineer";
