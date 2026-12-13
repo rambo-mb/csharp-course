@@ -1,0 +1,17 @@
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.exe
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.deps.json
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.runtimeconfig.json
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.runtimeconfig.dev.json
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.dll
+D:\LearningPath\csharp-course\day001\BusinessCard\bin\Debug\net11.0\BusinessCard.pdb
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.AssemblyInfoInputs.cache
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.AssemblyInfo.cs
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.csproj.CoreCompileInputs.cache
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.sourcelink.json
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.dll
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\refint\BusinessCard.dll
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.pdb
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\BusinessCard.genruntimeconfig.cache
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\ref\BusinessCard.dll
+D:\LearningPath\csharp-course\day001\BusinessCard\obj\Debug\net11.0\Business.DFF382A5.Up2Date
