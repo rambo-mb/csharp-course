@@ -4,6 +4,19 @@ string city = "Tashkent";
 string email = "qodirov.izzatjon.rambo.mb@gmail.com";
 string github = "github.com/rambo-mb";
 
+string logo = """
+                   ██╗ ██████╗
+                   ██║██╔═══██╗
+                   ██║██║   ██║
+                   ██║██║▄▄ ██║
+                   ██║╚██████╔╝
+                   ╚═╝ ╚══▀▀═╝
+""";
+
+Console.ForegroundColor = ConsoleColor.Cyan;
+Console.WriteLine(logo);
+Console.ResetColor();
+
 Console.WriteLine("╔════════════════════════════════════════════════╗");
 
 Console.WriteLine("║                                                ║");
