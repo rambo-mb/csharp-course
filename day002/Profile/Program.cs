@@ -1,4 +1,6 @@
-﻿Console.Write("Enter your name: ");
+﻿using System.Globalization;
+
+Console.Write("Enter your name: ");
 string? name = Console.ReadLine();
 
 Console.Write("Enter your age: ");
@@ -22,7 +24,8 @@ double weight = double.Parse(Console.ReadLine()!);
 
 Console.Write("Enter your height (m, e.g. 1.75): ");
 // TODO: use double.TryParse (day 9)
-double height = double.Parse(Console.ReadLine()!);
+string inputHeight = Console.ReadLine()!;
+double height = double.Parse(inputHeight.Replace(',', '.'), CultureInfo.InvariantCulture);
 
 double bmi = weight / (height * height);
 
