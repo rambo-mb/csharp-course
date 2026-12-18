@@ -2,6 +2,7 @@
 string? name = Console.ReadLine();
 
 Console.Write("Enter your age: ");
+// TODO: use int.TryParse (day 9)
 int age = int.Parse(Console.ReadLine()!);
 
 Console.Write("Enter your city: ");
@@ -14,3 +15,15 @@ Console.WriteLine($"* {"Age:",-5} {age,-11} *");
 Console.WriteLine($"* {"City:",-5} {city,-11} *");
 Console.WriteLine($"*{"",-19}*");
 Console.WriteLine("*********************");
+
+Console.Write("Enter your weight (kg): ");
+// TODO: use double.TryParse (day 9)
+double weight = double.Parse(Console.ReadLine()!);
+
+Console.Write("Enter your height (m, e.g. 1.75): ");
+// TODO: use double.TryParse (day 9)
+double height = double.Parse(Console.ReadLine()!);
+
+double bmi = weight / (height * height);
+
+Console.WriteLine($"Your BMI is {bmi:F1}");
